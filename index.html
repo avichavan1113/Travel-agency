@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sunrise Travels — Home</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>Sunrise Travels</h1>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h2>Explore the world with Sunrise Travels</h2>
+      <p>Handpicked tours, great prices, unforgettable experiences.</p>
+      <a class="cta" href="about.html">Learn More</a>
+    </section>
+
+    <section class="offers">
+      <h3>Top Destinations</h3>
+      <div class="cards">
+        <article class="card">
+          <h4>Goa Beaches</h4>
+          <p>Relax on golden sands and enjoy coastal life.</p>
+        </article>
+        <article class="card">
+          <h4>Himachal Hills</h4>
+          <p>Fresh mountain air, trekking and scenic views.</p>
+        </article>
+        <article class="card">
+          <h4>Kerala Backwaters</h4>
+          <p>Houseboats, spices, and tranquil canals.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Sunrise Travels • contact@sunrise.example</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
